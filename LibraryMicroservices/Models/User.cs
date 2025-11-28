@@ -1,6 +1,6 @@
 ﻿using System;
 
-namespace LibraryMicroservices.Models
+namespace LibraryMicroservices_docker.Models
 {
     public class User
     {

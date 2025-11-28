@@ -1,0 +1,7 @@
+{
+  "profiles": {
+    "LibraryMicroservices_docker": {
+      "commandName": "Project"
+    }
+  }
+}

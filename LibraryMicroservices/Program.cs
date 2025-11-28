@@ -1,6 +1,6 @@
 ﻿using System;
 
-namespace LibraryMicroservices
+namespace LibraryMicroservices_docker
 {
     class Program
     {

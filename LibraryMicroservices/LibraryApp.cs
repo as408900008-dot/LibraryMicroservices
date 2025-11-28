@@ -1,9 +1,9 @@
 ﻿using System;
 using System.Linq;
-using LibraryMicroservices.Services;
-using LibraryMicroservices.Models;
+using LibraryMicroservices_docker.Services;
+using LibraryMicroservices_docker.Models;
 
-namespace LibraryMicroservices
+namespace LibraryMicroservices_docker
 {
     public class LibraryApp
     {

@@ -1,9 +1,9 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
-using LibraryMicroservices.Models;
+using LibraryMicroservices_docker.Models;
 
-namespace LibraryMicroservices.Services
+namespace LibraryMicroservices_docker.Services
 {
     public class UserProfileService
     {
